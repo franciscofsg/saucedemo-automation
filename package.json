@@ -1,0 +1,15 @@
+{
+  "name": "saucedemo-cypress",
+  "version": "1.0.0",
+  "description": "Test",
+  "license": "ISC",
+  "author": "Francisco Socarrás",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "cypress": "^15.7.0"
+  }
+}
